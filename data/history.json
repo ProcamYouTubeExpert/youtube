@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-01T20:54:25.887Z",
+ "updatedAt": "2026-12-02T16:29:33.600Z",
  "points": [
   {
    "t": 1698710399000,
@@ -7816,111 +7816,9 @@
    "videos": 725
   },
   {
-   "t": 1795552210097,
-   "subscribers": 16800,
-   "views": 13010745,
-   "videos": 724
-  },
-  {
-   "t": 1795555479934,
-   "subscribers": 16800,
-   "views": 13010745,
-   "videos": 724
-  },
-  {
-   "t": 1795558875241,
-   "subscribers": 16800,
-   "views": 13010745,
-   "videos": 724
-  },
-  {
    "t": 1795562206325,
    "subscribers": 16800,
    "views": 13010745,
-   "videos": 724
-  },
-  {
-   "t": 1795565317239,
-   "subscribers": 16800,
-   "views": 13010745,
-   "videos": 724
-  },
-  {
-   "t": 1795569587256,
-   "subscribers": 16800,
-   "views": 13010745,
-   "videos": 724
-  },
-  {
-   "t": 1795573917009,
-   "subscribers": 16800,
-   "views": 13010745,
-   "videos": 724
-  },
-  {
-   "t": 1795577953196,
-   "subscribers": 16800,
-   "views": 13010745,
-   "videos": 724
-  },
-  {
-   "t": 1795581833822,
-   "subscribers": 16800,
-   "views": 13010745,
-   "videos": 724
-  },
-  {
-   "t": 1795585192921,
-   "subscribers": 16800,
-   "views": 13010745,
-   "videos": 724
-  },
-  {
-   "t": 1795588493126,
-   "subscribers": 16800,
-   "views": 13011557,
-   "videos": 724
-  },
-  {
-   "t": 1795593939446,
-   "subscribers": 16800,
-   "views": 13011557,
-   "videos": 725
-  },
-  {
-   "t": 1795598156424,
-   "subscribers": 16800,
-   "views": 13011557,
-   "videos": 725
-  },
-  {
-   "t": 1795602552838,
-   "subscribers": 16800,
-   "views": 13011557,
-   "videos": 725
-  },
-  {
-   "t": 1795605986053,
-   "subscribers": 16800,
-   "views": 13011557,
-   "videos": 723
-  },
-  {
-   "t": 1795609681143,
-   "subscribers": 16800,
-   "views": 13011557,
-   "videos": 724
-  },
-  {
-   "t": 1795614550864,
-   "subscribers": 16800,
-   "views": 13011557,
-   "videos": 724
-  },
-  {
-   "t": 1795618269643,
-   "subscribers": 16800,
-   "views": 13011557,
    "videos": 724
   },
   {
@@ -8246,6 +8144,12 @@
    "subscribers": 16800,
    "views": 13016928,
    "videos": 729
+  },
+  {
+   "t": 1796228973600,
+   "subscribers": 16800,
+   "views": 13017358,
+   "videos": 730
   }
  ]
 }
