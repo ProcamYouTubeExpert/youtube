@@ -1,23 +1,16 @@
 {
- "generatedAt": "2026-12-02T16:29:33.600Z",
+ "generatedAt": "2026-12-03T18:23:08.073Z",
  "sample": false,
- "startDate": "2026-11-05",
- "endDate": "2026-12-02",
+ "startDate": "2026-11-06",
+ "endDate": "2026-12-03",
  "totals": {
-  "views": 27964,
-  "watchMinutes": 10788,
-  "avgViewDurationSec": 54,
+  "views": 27853,
+  "watchMinutes": 10667,
+  "avgViewDurationSec": 53,
   "subscribersGained": 46,
-  "subscribersLost": 70
+  "subscribersLost": 72
  },
  "daily": [
-  {
-   "date": "2026-11-05",
-   "views": 909,
-   "watchMinutes": 408,
-   "subscribersGained": 1,
-   "subscribersLost": 0
-  },
   {
    "date": "2026-11-06",
    "views": 815,
@@ -174,7 +167,7 @@
   },
   {
    "date": "2026-11-28",
-   "views": 981,
+   "views": 972,
    "watchMinutes": 473,
    "subscribersGained": 2,
    "subscribersLost": 2
@@ -185,12 +178,19 @@
    "watchMinutes": 461,
    "subscribersGained": 1,
    "subscribersLost": 1
+  },
+  {
+   "date": "2026-11-30",
+   "views": 807,
+   "watchMinutes": 288,
+   "subscribersGained": 1,
+   "subscribersLost": 2
   }
  ],
  "countries": [
   {
    "country": "IN",
-   "views": 23746
+   "views": 23557
   },
   {
    "country": "PK",
@@ -236,11 +236,11 @@
   },
   {
    "group": "age18-24",
-   "percent": 24.9
+   "percent": 25
   },
   {
    "group": "age25-34",
-   "percent": 52.6
+   "percent": 52.7
   },
   {
    "group": "age35-44",
@@ -248,17 +248,17 @@
   },
   {
    "group": "age45-54",
-   "percent": 2.9
+   "percent": 2.6
   }
  ],
  "gender": [
   {
    "gender": "male",
-   "percent": 84.1
+   "percent": 84
   },
   {
    "gender": "female",
-   "percent": 15.9
+   "percent": 16
   }
  ],
  "errors": []
