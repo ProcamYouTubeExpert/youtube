@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:30:16.807Z",
+ "generatedAt": "2026-12-12T02:49:44.872Z",
  "sample": false,
  "channel": {
   "id": "UCFcBDqa1WtDlBExpx_y0nAQ",
@@ -8,8 +8,8 @@
   "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mnmIb_-Gd6hgZmj98Y-U4IhN-iGL4OTYDQgCtXDH_axRs=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 16800,
   "hiddenSubscriberCount": false,
-  "views": 13025787,
-  "videos": 736
+  "views": 13026418,
+  "videos": 738
  },
  "topVideos": [
   {
@@ -17,7 +17,7 @@
    "title": "Vedanta Delhi Half Marathon | English Commentary",
    "publishedAt": "2026-10-18T04:25:07Z",
    "thumbnail": "https://i.ytimg.com/vi/4EIdFPoDtrA/mqdefault.jpg",
-   "views": 3236370,
+   "views": 3236371,
    "likes": 1234,
    "comments": 7
   },
@@ -26,17 +26,17 @@
    "title": "Vedanta Delhi Half Marathon 2026 | Hindi Commentary",
    "publishedAt": "2026-10-18T16:36:55Z",
    "thumbnail": "https://i.ytimg.com/vi/RfT9YSCEpLo/mqdefault.jpg",
-   "views": 1870212,
+   "views": 1870219,
    "likes": 645,
-   "comments": 3
+   "comments": 2
   },
   {
    "id": "44Ea_XnkhY4",
    "title": "Vedanta Delhi Half Marathon 2026 | Finish Cam",
    "publishedAt": "2026-10-18T09:27:05Z",
    "thumbnail": "https://i.ytimg.com/vi/44Ea_XnkhY4/mqdefault.jpg",
-   "views": 1412282,
-   "likes": 1156,
+   "views": 1412287,
+   "likes": 1157,
    "comments": 16
   },
   {
@@ -44,7 +44,7 @@
    "title": "Watch My Finish | Vedanta Delhi Half Marathon 2026",
    "publishedAt": "2026-10-17T18:42:14Z",
    "thumbnail": "https://i.ytimg.com/vi/e3uVk5kPMHY/mqdefault.jpg",
-   "views": 1009378,
+   "views": 1009388,
    "likes": 7221,
    "comments": 3
   },
@@ -53,7 +53,7 @@
    "title": "Vedanta Delhi Half Marathon 2026 | Great Delhi Run",
    "publishedAt": "2026-10-18T18:37:39Z",
    "thumbnail": "https://i.ytimg.com/vi/o1LNXA6EGnA/mqdefault.jpg",
-   "views": 926648,
+   "views": 926652,
    "likes": 353,
    "comments": 5
   },
@@ -116,7 +116,7 @@
    "title": "5 AM race. But whose alarm goes off first? ⏰😂",
    "publishedAt": "2026-10-17T13:25:05Z",
    "thumbnail": "https://i.ytimg.com/vi/PtdFnRc6Anc/mqdefault.jpg",
-   "views": 147351,
+   "views": 147356,
    "likes": 863,
    "comments": 2
   },
@@ -125,7 +125,7 @@
    "title": "Celebrity Spotting at Vedanta Delhi Half Marathon | Watch Live on Oct 18",
    "publishedAt": "2026-10-14T11:30:10Z",
    "thumbnail": "https://i.ytimg.com/vi/kpZuqVTgK5Y/mqdefault.jpg",
-   "views": 133463,
+   "views": 133464,
    "likes": 565,
    "comments": 0
   },
@@ -143,7 +143,7 @@
    "title": "Indian Elite Men Highlights (Hemant, Shailesh & Mathur) │ VDHM 2026",
    "publishedAt": "2026-10-18T09:03:47Z",
    "thumbnail": "https://i.ytimg.com/vi/ja9m8KbdXhg/mqdefault.jpg",
-   "views": 119436,
+   "views": 119459,
    "likes": 1382,
    "comments": 6
   },
@@ -161,7 +161,7 @@
    "title": "International Elite Men Highlights │ Charles Mbatha Matata Wins!🏆",
    "publishedAt": "2026-10-18T08:59:25Z",
    "thumbnail": "https://i.ytimg.com/vi/MSJm2WtrsCw/mqdefault.jpg",
-   "views": 95270,
+   "views": 95273,
    "likes": 763,
    "comments": 3
   },
@@ -179,7 +179,7 @@
    "title": "Matata Wins Delhi! 🔥 New Course Record | VDHM 2026 #Shorts",
    "publishedAt": "2026-10-18T04:05:53Z",
    "thumbnail": "https://i.ytimg.com/vi/BkeWxYf9lhM/mqdefault.jpg",
-   "views": 54923,
+   "views": 54944,
    "likes": 1003,
    "comments": 22
   },
@@ -188,7 +188,7 @@
    "title": "Sawan Barwal Finishes in 1:02:46 at Vedanta Delhi Half Marathon 2024",
    "publishedAt": "2026-10-09T06:34:47Z",
    "thumbnail": "https://i.ytimg.com/vi/vInWz4Seomg/mqdefault.jpg",
-   "views": 51765,
+   "views": 51772,
    "likes": 1758,
    "comments": 3
   },
@@ -240,12 +240,30 @@
  ],
  "recentVideos": [
   {
+   "id": "4WWBG7X5j3U",
+   "title": "Tata Steel World 25K Kolkata LIVE In Hindi | Apno Ko Daudte Dekhiye, Records Toot-te Dekhiye!",
+   "publishedAt": "2026-12-11T15:51:30Z",
+   "thumbnail": "https://i.ytimg.com/vi/4WWBG7X5j3U/mqdefault.jpg",
+   "views": 216,
+   "likes": 8,
+   "comments": 0
+  },
+  {
+   "id": "x89Qiywzwdc",
+   "title": "Ek Race, Four Ways To Watch! | TSW25K 2026",
+   "publishedAt": "2026-12-11T11:30:14Z",
+   "thumbnail": "https://i.ytimg.com/vi/x89Qiywzwdc/mqdefault.jpg",
+   "views": 81,
+   "likes": 5,
+   "comments": 0
+  },
+  {
    "id": "7sLhquf-94M",
    "title": "The countdown to the TSW25K is officially ON!  🏃‍♂️",
    "publishedAt": "2026-12-10T07:56:47Z",
    "thumbnail": "https://i.ytimg.com/vi/7sLhquf-94M/mqdefault.jpg",
-   "views": 1154,
-   "likes": 16,
+   "views": 1193,
+   "likes": 18,
    "comments": 0
   },
   {
@@ -253,8 +271,8 @@
    "title": "Race Day Par Yeh 3 Galtiyan Mat Karna! 🚫🏃‍♂️ | TSW25K",
    "publishedAt": "2026-12-09T14:17:33Z",
    "thumbnail": "https://i.ytimg.com/vi/-AYpUj2H1hg/mqdefault.jpg",
-   "views": 307,
-   "likes": 2,
+   "views": 319,
+   "likes": 3,
    "comments": 0
   },
   {
@@ -262,8 +280,8 @@
    "title": "Colin Jackson & Rob Walker Explored Kolkata ! | TSW25K 2026",
    "publishedAt": "2026-12-08T13:15:57Z",
    "thumbnail": "https://i.ytimg.com/vi/zUs6qEWPUn0/mqdefault.jpg",
-   "views": 176,
-   "likes": 3,
+   "views": 212,
+   "likes": 4,
    "comments": 0
   },
   {
@@ -271,7 +289,7 @@
    "title": "Runners Ki Secret Bhasha Decode Karein! 😂 | TSW25K 2026",
    "publishedAt": "2026-12-07T12:58:57Z",
    "thumbnail": "https://i.ytimg.com/vi/jopUdVBtvT4/mqdefault.jpg",
-   "views": 623,
+   "views": 628,
    "likes": 6,
    "comments": 0
   },
@@ -280,7 +298,7 @@
    "title": "From Mocking Runners to Procam Race Obsession 🏃‍♂️ | TSW25K",
    "publishedAt": "2026-12-06T14:19:40Z",
    "thumbnail": "https://i.ytimg.com/vi/4rmD1KQfVIA/mqdefault.jpg",
-   "views": 464,
+   "views": 468,
    "likes": 11,
    "comments": 1
   },
@@ -289,7 +307,7 @@
    "title": "10 Saal, Sitaron Ki Parampara: Kaun-Kaun Dauda Kolkata? | TSW25K",
    "publishedAt": "2026-12-05T12:28:28Z",
    "thumbnail": "https://i.ytimg.com/vi/Sgojd8CdTTY/mqdefault.jpg",
-   "views": 213,
+   "views": 215,
    "likes": 7,
    "comments": 0
   },
@@ -298,7 +316,7 @@
    "title": "Kolkata Sets the Pace Again - Live 20th Dec TSW25K 2026",
    "publishedAt": "2026-12-04T12:00:25Z",
    "thumbnail": "https://i.ytimg.com/vi/ZXH-xEw2x3E/mqdefault.jpg",
-   "views": 269,
+   "views": 271,
    "likes": 19,
    "comments": 0
   },
@@ -316,7 +334,7 @@
    "title": "Delivery boy se Coach tak.. kaise badli ye daud? 👇 | TSW25K 2026",
    "publishedAt": "2026-11-30T06:44:29Z",
    "thumbnail": "https://i.ytimg.com/vi/p2XHbWR-iH0/mqdefault.jpg",
-   "views": 385,
+   "views": 386,
    "likes": 11,
    "comments": 2
   },
@@ -325,26 +343,8 @@
    "title": "The Real Finish Line Is Who You Become | TSW25K 2026",
    "publishedAt": "2026-11-29T05:30:01Z",
    "thumbnail": "https://i.ytimg.com/vi/MP0ASRQQr24/mqdefault.jpg",
-   "views": 323,
+   "views": 324,
    "likes": 10,
-   "comments": 0
-  },
-  {
-   "id": "SWKZB8jqdyg",
-   "title": "Gulveer Singh | ARMY SE AAYA, TRACK PAR CHHAAYA ! (TSK 25K)",
-   "publishedAt": "2026-11-27T09:20:51Z",
-   "thumbnail": "https://i.ytimg.com/vi/SWKZB8jqdyg/mqdefault.jpg",
-   "views": 337,
-   "likes": 12,
-   "comments": 1
-  },
-  {
-   "id": "lILAJW1kngU",
-   "title": "Coach Se Seekhi Race, Phir Dikhaayi Apni Pace | Kenenisa Bekele vs Haile  (2003 Paris & TSK 25K)",
-   "publishedAt": "2026-11-26T11:39:38Z",
-   "thumbnail": "https://i.ytimg.com/vi/lILAJW1kngU/mqdefault.jpg",
-   "views": 72,
-   "likes": 9,
    "comments": 0
   }
  ]

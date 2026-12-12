@@ -1,23 +1,16 @@
 {
- "generatedAt": "2026-12-11T09:30:16.807Z",
+ "generatedAt": "2026-12-12T02:49:44.872Z",
  "sample": false,
- "startDate": "2026-11-14",
- "endDate": "2026-12-11",
+ "startDate": "2026-11-15",
+ "endDate": "2026-12-12",
  "totals": {
-  "views": 28448,
-  "watchMinutes": 10626,
-  "avgViewDurationSec": 51,
-  "subscribersGained": 48,
-  "subscribersLost": 76
+  "views": 27456,
+  "watchMinutes": 10551,
+  "avgViewDurationSec": 52,
+  "subscribersGained": 51,
+  "subscribersLost": 78
  },
  "daily": [
-  {
-   "date": "2026-11-14",
-   "views": 1799,
-   "watchMinutes": 327,
-   "subscribersGained": 2,
-   "subscribersLost": 1
-  },
   {
    "date": "2026-11-15",
    "views": 955,
@@ -174,7 +167,7 @@
   },
   {
    "date": "2026-12-07",
-   "views": 1135,
+   "views": 1118,
    "watchMinutes": 354,
    "subscribersGained": 1,
    "subscribersLost": 3
@@ -185,28 +178,31 @@
    "watchMinutes": 375,
    "subscribersGained": 1,
    "subscribersLost": 4
+  },
+  {
+   "date": "2026-12-09",
+   "views": 824,
+   "watchMinutes": 252,
+   "subscribersGained": 5,
+   "subscribersLost": 3
   }
  ],
  "countries": [
   {
    "country": "IN",
-   "views": 23692
+   "views": 23018
   },
   {
    "country": "PK",
    "views": 136
   },
   {
-   "country": "ID",
-   "views": 111
-  },
-  {
-   "country": "US",
-   "views": 36
-  },
-  {
    "country": "KE",
    "views": 33
+  },
+  {
+   "country": "ID",
+   "views": 21
   },
   {
    "country": "AZ",
@@ -227,6 +223,10 @@
   {
    "country": "KG",
    "views": 0
+  },
+  {
+   "country": "SY",
+   "views": 0
   }
  ],
  "ageGroups": [
@@ -236,29 +236,29 @@
   },
   {
    "group": "age18-24",
-   "percent": 26
+   "percent": 26.2
   },
   {
    "group": "age25-34",
-   "percent": 53.1
+   "percent": 54
   },
   {
    "group": "age35-44",
-   "percent": 18.1
+   "percent": 17.3
   },
   {
    "group": "age45-54",
-   "percent": 2.6
+   "percent": 2.2
   }
  ],
  "gender": [
   {
    "gender": "male",
-   "percent": 84.3
+   "percent": 84.2
   },
   {
    "gender": "female",
-   "percent": 15.7
+   "percent": 15.8
   }
  ],
  "errors": []
