@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-21T16:11:25.603Z",
+ "generatedAt": "2026-12-21T22:59:20.699Z",
  "sample": false,
  "startDate": "2026-11-24",
  "endDate": "2026-12-21",
  "totals": {
-  "views": 4750361,
-  "watchMinutes": 1274033,
-  "avgViewDurationSec": 33,
-  "subscribersGained": 13782,
-  "subscribersLost": 2146
+  "views": 9941534,
+  "watchMinutes": 2294059,
+  "avgViewDurationSec": 32,
+  "subscribersGained": 20092,
+  "subscribersLost": 3687
  },
  "daily": [
   {
@@ -174,10 +174,10 @@
   },
   {
    "date": "2026-12-17",
-   "views": 2503638,
-   "watchMinutes": 610503,
+   "views": 2503649,
+   "watchMinutes": 610668,
    "subscribersGained": 3351,
-   "subscribersLost": 454
+   "subscribersLost": 453
   },
   {
    "date": "2026-12-18",
@@ -185,48 +185,55 @@
    "watchMinutes": 453884,
    "subscribersGained": 10362,
    "subscribersLost": 1627
+  },
+  {
+   "date": "2026-12-19",
+   "views": 5191162,
+   "watchMinutes": 1019862,
+   "subscribersGained": 6310,
+   "subscribersLost": 1542
   }
  ],
  "countries": [
   {
    "country": "IN",
-   "views": 4745781
-  },
-  {
-   "country": "US",
-   "views": 173
-  },
-  {
-   "country": "PK",
-   "views": 80
-  },
-  {
-   "country": "BD",
-   "views": 59
+   "views": 9932713
   },
   {
    "country": "KE",
-   "views": 33
+   "views": 535
+  },
+  {
+   "country": "US",
+   "views": 528
+  },
+  {
+   "country": "BD",
+   "views": 371
+  },
+  {
+   "country": "PK",
+   "views": 269
   },
   {
    "country": "ID",
-   "views": 29
+   "views": 236
   },
   {
-   "country": "LK",
-   "views": 16
+   "country": "ES",
+   "views": 219
   },
   {
-   "country": "AZ",
-   "views": 0
+   "country": "FR",
+   "views": 212
   },
   {
-   "country": "IQ",
-   "views": 0
+   "country": "TZ",
+   "views": 198
   },
   {
-   "country": "JP",
-   "views": 0
+   "country": "NP",
+   "views": 169
   }
  ],
  "ageGroups": [
@@ -236,41 +243,41 @@
   },
   {
    "group": "age18-24",
-   "percent": 6.3
+   "percent": 12.2
   },
   {
    "group": "age25-34",
-   "percent": 41.7
+   "percent": 43.9
   },
   {
    "group": "age35-44",
-   "percent": 29
+   "percent": 26.1
   },
   {
    "group": "age45-54",
-   "percent": 18.4
+   "percent": 14.7
   },
   {
    "group": "age55-64",
-   "percent": 1.9
+   "percent": 1.2
   },
   {
    "group": "age65-",
-   "percent": 1.6
+   "percent": 1
   }
  ],
  "gender": [
   {
    "gender": "male",
-   "percent": 71.1
+   "percent": 72.7
   },
   {
    "gender": "female",
-   "percent": 28.8
+   "percent": 27.2
   },
   {
    "gender": "genderUserSpecified",
-   "percent": 0.2
+   "percent": 0.1
   }
  ],
  "errors": []
