@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T15:26:57.496Z",
+ "generatedAt": "2026-12-24T20:45:18.829Z",
  "sample": false,
  "channel": {
   "id": "UCFcBDqa1WtDlBExpx_y0nAQ",
@@ -9,7 +9,7 @@
   "subscribers": 33400,
   "hiddenSubscriberCount": false,
   "views": 29208232,
-  "videos": 781
+  "videos": 782
  },
  "topVideos": [
   {
@@ -17,7 +17,7 @@
    "title": "Vedanta Delhi Half Marathon | English Commentary",
    "publishedAt": "2026-10-18T04:25:07Z",
    "thumbnail": "https://i.ytimg.com/vi/4EIdFPoDtrA/mqdefault.jpg",
-   "views": 3236465,
+   "views": 3236466,
    "likes": 1234,
    "comments": 8
   },
@@ -26,8 +26,8 @@
    "title": "Replay | Tata Steel World 25K Kolkata 2026 | Elite Race World Feed | English Commentary",
    "publishedAt": "2026-12-20T05:09:27Z",
    "thumbnail": "https://i.ytimg.com/vi/oy1POHfhoPk/mqdefault.jpg",
-   "views": 2160798,
-   "likes": 616,
+   "views": 2423549,
+   "likes": 646,
    "comments": 1
   },
   {
@@ -35,16 +35,25 @@
    "title": "Vedanta Delhi Half Marathon 2026 | Hindi Commentary",
    "publishedAt": "2026-10-18T16:36:55Z",
    "thumbnail": "https://i.ytimg.com/vi/RfT9YSCEpLo/mqdefault.jpg",
-   "views": 1870424,
+   "views": 1870427,
    "likes": 645,
    "comments": 2
+  },
+  {
+   "id": "3xO1gBjwqyY",
+   "title": "Replay| Watch Me Finish Cam | Relive Your Finish | Tata Steel World 25K Kolkata 2026",
+   "publishedAt": "2026-12-21T05:25:53Z",
+   "thumbnail": "https://i.ytimg.com/vi/3xO1gBjwqyY/mqdefault.jpg",
+   "views": 1508370,
+   "likes": 713,
+   "comments": 8
   },
   {
    "id": "44Ea_XnkhY4",
    "title": "Vedanta Delhi Half Marathon 2026 | Finish Cam",
    "publishedAt": "2026-10-18T09:27:05Z",
    "thumbnail": "https://i.ytimg.com/vi/44Ea_XnkhY4/mqdefault.jpg",
-   "views": 1412677,
+   "views": 1412683,
    "likes": 1156,
    "comments": 16
   },
@@ -53,26 +62,17 @@
    "title": "Pehle Kadam Se Attack! 🔥 Ankita Dhyani's Fearless Run | TSW25K Kolkata 2026",
    "publishedAt": "2026-12-20T13:30:31Z",
    "thumbnail": "https://i.ytimg.com/vi/5-cVK8A3PXQ/mqdefault.jpg",
-   "views": 1282099,
+   "views": 1282140,
    "likes": 7312,
    "comments": 9
-  },
-  {
-   "id": "3xO1gBjwqyY",
-   "title": "Replay| Watch Me Finish Cam | Relive Your Finish | Tata Steel World 25K Kolkata 2026",
-   "publishedAt": "2026-12-21T05:25:53Z",
-   "thumbnail": "https://i.ytimg.com/vi/3xO1gBjwqyY/mqdefault.jpg",
-   "views": 1198527,
-   "likes": 645,
-   "comments": 8
   },
   {
    "id": "i0JpK-9OqLU",
    "title": "Replay | Tata Steel World 25K Kolkata 2026 | भारतीय धावकों पर सबकी नज़र | हिंदी कमेंट्री",
    "publishedAt": "2026-12-20T15:47:59Z",
    "thumbnail": "https://i.ytimg.com/vi/i0JpK-9OqLU/mqdefault.jpg",
-   "views": 1086832,
-   "likes": 302,
+   "views": 1149619,
+   "likes": 320,
    "comments": 6
   },
   {
@@ -80,7 +80,7 @@
    "title": "Watch My Finish | Vedanta Delhi Half Marathon 2026",
    "publishedAt": "2026-10-17T18:42:14Z",
    "thumbnail": "https://i.ytimg.com/vi/e3uVk5kPMHY/mqdefault.jpg",
-   "views": 1009600,
+   "views": 1009605,
    "likes": 7212,
    "comments": 3
   },
@@ -98,7 +98,7 @@
    "title": "Olympic Champions & World’s Best LIVE! Tata Steel World 25K Kolkata World Feed | #TSW25K 2026",
    "publishedAt": "2026-12-14T14:19:59Z",
    "thumbnail": "https://i.ytimg.com/vi/gKdSHaQJOpw/mqdefault.jpg",
-   "views": 864190,
+   "views": 864201,
    "likes": 2168,
    "comments": 68
   },
@@ -107,7 +107,7 @@
    "title": "Kya Kolkata Apna Hi World Record Beat Karega? ⏱️ ! | TSW25K 2026",
    "publishedAt": "2026-12-16T13:08:29Z",
    "thumbnail": "https://i.ytimg.com/vi/gyy61_V22XU/mqdefault.jpg",
-   "views": 805821,
+   "views": 805827,
    "likes": 2544,
    "comments": 9
   },
@@ -116,7 +116,7 @@
    "title": "Fighter Planes Se 30,000 Sapnon Ki Udaan! Red Road  | TSW25K Kolkata 2026",
    "publishedAt": "2026-12-16T14:30:33Z",
    "thumbnail": "https://i.ytimg.com/vi/FJsiTNNCTG0/mqdefault.jpg",
-   "views": 737927,
+   "views": 737930,
    "likes": 3379,
    "comments": 11
   },
@@ -125,7 +125,7 @@
    "title": "🔴 LIVE NOW | India's Elite Women Chase Kolkata 25K Glory",
    "publishedAt": "2026-12-19T23:24:45Z",
    "thumbnail": "https://i.ytimg.com/vi/jLriZs7spkk/mqdefault.jpg",
-   "views": 669429,
+   "views": 669460,
    "likes": 1420,
    "comments": 2
   },
@@ -134,7 +134,7 @@
    "title": "Kolkata Ka Naya Dashak Phir Itihas Rachega?⏱️ ! | TSW25K 2026",
    "publishedAt": "2026-12-16T13:11:04Z",
    "thumbnail": "https://i.ytimg.com/vi/6JXdwrtIhLI/mqdefault.jpg",
-   "views": 669259,
+   "views": 669260,
    "likes": 1973,
    "comments": 4
   },
@@ -143,8 +143,8 @@
    "title": "Replay | Ananda Run | Kolkata Runs for a Cause | Tata Steel World 25K Kolkata 2026",
    "publishedAt": "2026-12-20T19:14:09Z",
    "thumbnail": "https://i.ytimg.com/vi/F4zmXVKRNTg/mqdefault.jpg",
-   "views": 604725,
-   "likes": 134,
+   "views": 608132,
+   "likes": 136,
    "comments": 1
   },
   {
@@ -152,7 +152,7 @@
    "title": "Sunfeast India Move As One | #MoveForGood",
    "publishedAt": "2021-08-05T12:02:53Z",
    "thumbnail": "https://i.ytimg.com/vi/Qw4h11xNgB0/mqdefault.jpg",
-   "views": 599911,
+   "views": 599912,
    "likes": 44,
    "comments": 0
   },
@@ -161,7 +161,7 @@
    "title": "Maidan Taiyaar Hai, Ab Aapki Baari! 🏃 Watch TSW 25K Live On YouTube 🔴  | TSW25K Kolkata 2026",
    "publishedAt": "2026-12-17T13:21:52Z",
    "thumbnail": "https://i.ytimg.com/vi/xUWxPkX5HPY/mqdefault.jpg",
-   "views": 572828,
+   "views": 572832,
    "likes": 2752,
    "comments": 4
   },
@@ -170,8 +170,8 @@
    "title": "Ek Race, Four Ways To Watch! | TSW25K 2026",
    "publishedAt": "2026-12-11T11:30:14Z",
    "thumbnail": "https://i.ytimg.com/vi/x89Qiywzwdc/mqdefault.jpg",
-   "views": 572638,
-   "likes": 16387,
+   "views": 572644,
+   "likes": 16385,
    "comments": 51
   },
   {
@@ -179,7 +179,7 @@
    "title": "Tata Steel World 25K Kolkata LIVE In Hindi | Apno Ko Daudte Dekhiye, Records Toot-te Dekhiye!",
    "publishedAt": "2026-12-11T15:51:30Z",
    "thumbnail": "https://i.ytimg.com/vi/4WWBG7X5j3U/mqdefault.jpg",
-   "views": 515902,
+   "views": 515911,
    "likes": 1736,
    "comments": 64
   },
@@ -188,7 +188,7 @@
    "title": "Baaton Se Raftaar Tak! Tata Steel World 25K Kolkata LIVE In Hindi | #TSW25K",
    "publishedAt": "2026-12-15T14:30:19Z",
    "thumbnail": "https://i.ytimg.com/vi/QYPj-oq1DI0/mqdefault.jpg",
-   "views": 507186,
+   "views": 507188,
    "likes": 1939,
    "comments": 4
   },
@@ -197,7 +197,7 @@
    "title": "Is Baar Camera Aap Par! Watch Me Finish Feed LIVE on YouTube ▶  | TSW25K Kolkata 2026",
    "publishedAt": "2026-12-17T16:30:31Z",
    "thumbnail": "https://i.ytimg.com/vi/Wdf2jtNU94g/mqdefault.jpg",
-   "views": 493557,
+   "views": 493561,
    "likes": 3071,
    "comments": 26
   },
@@ -206,7 +206,7 @@
    "title": "Kolkata-r Notun Runway: 20 Dec Live On YouTube 🔴  | TSW25K Kolkata 2026",
    "publishedAt": "2026-12-16T13:23:14Z",
    "thumbnail": "https://i.ytimg.com/vi/_vy86ClJc1E/mqdefault.jpg",
-   "views": 416149,
+   "views": 416158,
    "likes": 2280,
    "comments": 11
   },
@@ -215,7 +215,7 @@
    "title": "A Run Before the Run? 😄 | Tata Steel World 25K Kolkata 2026 is LIVE!",
    "publishedAt": "2026-12-19T23:24:32Z",
    "thumbnail": "https://i.ytimg.com/vi/0KZ2g4D6yVc/mqdefault.jpg",
-   "views": 372061,
+   "views": 372077,
    "likes": 1398,
    "comments": 4
   },
@@ -224,7 +224,7 @@
    "title": "Maidan Is Ready! Watch TSW 25K Live On YouTube 🔴  | TSW25K 2026",
    "publishedAt": "2026-12-17T14:30:36Z",
    "thumbnail": "https://i.ytimg.com/vi/_fsjTTQhLIA/mqdefault.jpg",
-   "views": 352921,
+   "views": 352931,
    "likes": 1949,
    "comments": 8
   },
@@ -233,18 +233,27 @@
    "title": "Ananda Run LIVE | Non-Stop Masti, Dhol Aur Daud! | Tata Steel World 25K Kolkata | 20 Dec, 9 AM",
    "publishedAt": "2026-12-12T14:38:11Z",
    "thumbnail": "https://i.ytimg.com/vi/74Htju0dtww/mqdefault.jpg",
-   "views": 350010,
+   "views": 350014,
    "likes": 1400,
    "comments": 59
   }
  ],
  "recentVideos": [
   {
+   "id": "vXZSCD7ZFh4",
+   "title": "Running the Ananda Run in a Saree! | Dr. Avanti Bagchi | TSW25K Kolkata 2026",
+   "publishedAt": "2026-12-24T16:00:17Z",
+   "thumbnail": "https://i.ytimg.com/vi/vXZSCD7ZFh4/mqdefault.jpg",
+   "views": 15,
+   "likes": 2,
+   "comments": 0
+  },
+  {
    "id": "cZs16n9YeMw",
    "title": "We played Spin the Wheel with a runner at Ananda Run during Tata Steel World 25K Kolkata 2026",
    "publishedAt": "2026-12-24T15:23:06Z",
    "thumbnail": "https://i.ytimg.com/vi/cZs16n9YeMw/mqdefault.jpg",
-   "views": 1,
+   "views": 8,
    "likes": 0,
    "comments": 0
   },
@@ -262,7 +271,7 @@
    "title": "We played \"Wrong Answers Only\" game runners ke sath in this full Ananda Run masti",
    "publishedAt": "2026-12-23T14:53:30Z",
    "thumbnail": "https://i.ytimg.com/vi/2RrLL7SWkmw/mqdefault.jpg",
-   "views": 41,
+   "views": 50,
    "likes": 0,
    "comments": 0
   },
@@ -271,7 +280,7 @@
    "title": "मुंबई की असली पहचान उसकी रफ़्तार है!",
    "publishedAt": "2026-12-23T11:42:43Z",
    "thumbnail": "https://i.ytimg.com/vi/9upvJV5xQOc/mqdefault.jpg",
-   "views": 99,
+   "views": 115,
    "likes": 5,
    "comments": 1
   },
@@ -280,7 +289,7 @@
    "title": "TSW25K Kolkata 2026 - Official Race Highlights | International & Indian Elites",
    "publishedAt": "2026-12-22T15:51:01Z",
    "thumbnail": "https://i.ytimg.com/vi/-vR4zEd4X7s/mqdefault.jpg",
-   "views": 23979,
+   "views": 42616,
    "likes": 4,
    "comments": 0
   },
@@ -289,7 +298,7 @@
    "title": "TSW25K Kolkata 2026 Highlights | Ankita Ka Debut Dhamaka & 1-Sec Ka Thriller",
    "publishedAt": "2026-12-22T15:50:57Z",
    "thumbnail": "https://i.ytimg.com/vi/1n8ckEspSsw/mqdefault.jpg",
-   "views": 16021,
+   "views": 27537,
    "likes": 9,
    "comments": 0
   },
@@ -298,7 +307,7 @@
    "title": "This January, Get Ready for India’s Biggest Running Festival | Tata Mumbai Marathon 2027",
    "publishedAt": "2026-12-21T14:07:40Z",
    "thumbnail": "https://i.ytimg.com/vi/vdObY0IbJck/mqdefault.jpg",
-   "views": 755,
+   "views": 790,
    "likes": 16,
    "comments": 2
   },
@@ -307,8 +316,8 @@
    "title": "Official Race Highlights | International Elite Men & Women |  TSW25K Kolkata 2026",
    "publishedAt": "2026-12-21T09:30:24Z",
    "thumbnail": "https://i.ytimg.com/vi/IA7slKH5uiM/mqdefault.jpg",
-   "views": 19893,
-   "likes": 6,
+   "views": 34271,
+   "likes": 7,
    "comments": 0
   },
   {
@@ -316,8 +325,8 @@
    "title": "Runners Play Wrong Answers Only 😂| TSW25K Kolkata 2026",
    "publishedAt": "2026-12-21T07:46:32Z",
    "thumbnail": "https://i.ytimg.com/vi/galx6qT-qjQ/mqdefault.jpg",
-   "views": 363,
-   "likes": 6,
+   "views": 376,
+   "likes": 7,
    "comments": 0
   },
   {
@@ -325,7 +334,7 @@
    "title": "Official Race Highlights | Indian Elite Men & Women | TSW25K Kolkata 2026",
    "publishedAt": "2026-12-21T07:26:36Z",
    "thumbnail": "https://i.ytimg.com/vi/Icvq9ct_-k0/mqdefault.jpg",
-   "views": 21870,
+   "views": 38055,
    "likes": 12,
    "comments": 0
   },
@@ -334,18 +343,9 @@
    "title": "Replay| Watch Me Finish Cam | Relive Your Finish | Tata Steel World 25K Kolkata 2026",
    "publishedAt": "2026-12-21T05:25:53Z",
    "thumbnail": "https://i.ytimg.com/vi/3xO1gBjwqyY/mqdefault.jpg",
-   "views": 1198527,
-   "likes": 645,
+   "views": 1508370,
+   "likes": 713,
    "comments": 8
-  },
-  {
-   "id": "F4zmXVKRNTg",
-   "title": "Replay | Ananda Run | Kolkata Runs for a Cause | Tata Steel World 25K Kolkata 2026",
-   "publishedAt": "2026-12-20T19:14:09Z",
-   "thumbnail": "https://i.ytimg.com/vi/F4zmXVKRNTg/mqdefault.jpg",
-   "views": 604725,
-   "likes": 134,
-   "comments": 1
   }
  ]
 }
