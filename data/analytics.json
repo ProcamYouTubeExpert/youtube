@@ -1,23 +1,16 @@
 {
- "generatedAt": "2026-12-23T16:46:18.903Z",
+ "generatedAt": "2026-12-24T01:53:43.378Z",
  "sample": false,
- "startDate": "2026-11-26",
- "endDate": "2026-12-23",
+ "startDate": "2026-11-27",
+ "endDate": "2026-12-24",
  "totals": {
-  "views": 10491359,
-  "watchMinutes": 4742212,
-  "avgViewDurationSec": 73,
-  "subscribersGained": 20190,
-  "subscribersLost": 3857
+  "views": 12210391,
+  "watchMinutes": 12813732,
+  "avgViewDurationSec": 164,
+  "subscribersGained": 20381,
+  "subscribersLost": 3900
  },
  "daily": [
-  {
-   "date": "2026-11-26",
-   "views": 788,
-   "watchMinutes": 324,
-   "subscribersGained": 4,
-   "subscribersLost": 1
-  },
   {
    "date": "2026-11-27",
    "views": 765,
@@ -174,8 +167,8 @@
   },
   {
    "date": "2026-12-19",
-   "views": 5191162,
-   "watchMinutes": 1019862,
+   "views": 5183747,
+   "watchMinutes": 1019122,
    "subscribersGained": 6310,
    "subscribersLost": 1542
   },
@@ -185,12 +178,19 @@
    "watchMinutes": 2449809,
    "subscribersGained": 104,
    "subscribersLost": 180
+  },
+  {
+   "date": "2026-12-21",
+   "views": 1727235,
+   "watchMinutes": 8072584,
+   "subscribersGained": 195,
+   "subscribersLost": 44
   }
  ],
  "countries": [
   {
    "country": "IN",
-   "views": 10485309
+   "views": 12211408
   },
   {
    "country": "US",
@@ -214,7 +214,7 @@
   },
   {
    "country": "TZ",
-   "views": 260
+   "views": 280
   },
   {
    "country": "ES",
@@ -232,15 +232,15 @@
  "ageGroups": [
   {
    "group": "age13-17",
-   "percent": 1.1
+   "percent": 0.9
   },
   {
    "group": "age18-24",
-   "percent": 12.3
+   "percent": 12.9
   },
   {
    "group": "age25-34",
-   "percent": 43.6
+   "percent": 43.2
   },
   {
    "group": "age35-44",
@@ -248,29 +248,29 @@
   },
   {
    "group": "age45-54",
-   "percent": 14.8
+   "percent": 15.2
   },
   {
    "group": "age55-64",
-   "percent": 1.1
+   "percent": 0.9
   },
   {
    "group": "age65-",
-   "percent": 1
+   "percent": 0.8
   }
  ],
  "gender": [
   {
    "gender": "male",
-   "percent": 72.5
+   "percent": 72.3
   },
   {
    "gender": "female",
-   "percent": 27.4
+   "percent": 27.5
   },
   {
    "gender": "genderUserSpecified",
-   "percent": 0.1
+   "percent": 0.2
   }
  ],
  "errors": []
