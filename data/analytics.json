@@ -1,23 +1,16 @@
 {
- "generatedAt": "2026-12-25T14:57:13.068Z",
+ "generatedAt": "2026-12-26T00:19:43.221Z",
  "sample": false,
- "startDate": "2026-11-28",
- "endDate": "2026-12-25",
+ "startDate": "2026-11-29",
+ "endDate": "2026-12-26",
  "totals": {
-  "views": 13567928,
-  "watchMinutes": 14640340,
-  "avgViewDurationSec": 164,
-  "subscribersGained": 20452,
-  "subscribersLost": 3925
+  "views": 16054229,
+  "watchMinutes": 18952698,
+  "avgViewDurationSec": 181,
+  "subscribersGained": 20528,
+  "subscribersLost": 3933
  },
  "daily": [
-  {
-   "date": "2026-11-28",
-   "views": 972,
-   "watchMinutes": 473,
-   "subscribersGained": 2,
-   "subscribersLost": 2
-  },
   {
    "date": "2026-11-29",
    "views": 784,
@@ -174,8 +167,8 @@
   },
   {
    "date": "2026-12-21",
-   "views": 1727235,
-   "watchMinutes": 8072584,
+   "views": 1725552,
+   "watchMinutes": 8067376,
    "subscribersGained": 195,
    "subscribersLost": 44
   },
@@ -185,16 +178,23 @@
    "watchMinutes": 1828910,
    "subscribersGained": 71,
    "subscribersLost": 29
+  },
+  {
+   "date": "2026-12-23",
+   "views": 2488956,
+   "watchMinutes": 4318040,
+   "subscribersGained": 78,
+   "subscribersLost": 10
   }
  ],
  "countries": [
   {
    "country": "IN",
-   "views": 13570598
+   "views": 16058358
   },
   {
    "country": "US",
-   "views": 621
+   "views": 743
   },
   {
    "country": "KE",
@@ -232,37 +232,37 @@
  "ageGroups": [
   {
    "group": "age13-17",
-   "percent": 0.8
+   "percent": 0.7
   },
   {
    "group": "age18-24",
-   "percent": 13.2
+   "percent": 13.5
   },
   {
    "group": "age25-34",
-   "percent": 42.6
+   "percent": 41.5
   },
   {
    "group": "age35-44",
-   "percent": 26.3
+   "percent": 27.2
   },
   {
    "group": "age45-54",
-   "percent": 15.5
+   "percent": 15.8
   },
   {
    "group": "age55-64",
-   "percent": 0.8
+   "percent": 0.7
   },
   {
    "group": "age65-",
-   "percent": 0.7
+   "percent": 0.6
   }
  ],
  "gender": [
   {
    "gender": "male",
-   "percent": 72.5
+   "percent": 72.4
   },
   {
    "gender": "female",
