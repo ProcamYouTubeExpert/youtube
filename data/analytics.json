@@ -1,23 +1,16 @@
 {
- "generatedAt": "2026-12-29T19:05:49.065Z",
+ "generatedAt": "2026-12-30T07:14:31.427Z",
  "sample": false,
- "startDate": "2026-12-02",
- "endDate": "2026-12-29",
+ "startDate": "2026-12-03",
+ "endDate": "2026-12-30",
  "totals": {
-  "views": 18679276,
-  "watchMinutes": 23169643,
+  "views": 18679985,
+  "watchMinutes": 23170810,
   "avgViewDurationSec": 193,
   "subscribersGained": 20630,
-  "subscribersLost": 3947
+  "subscribersLost": 3953
  },
  "daily": [
-  {
-   "date": "2026-12-02",
-   "views": 1326,
-   "watchMinutes": 436,
-   "subscribersGained": 3,
-   "subscribersLost": 1
-  },
   {
    "date": "2026-12-03",
    "views": 991,
@@ -185,12 +178,19 @@
    "watchMinutes": 1401,
    "subscribersGained": 3,
    "subscribersLost": 5
+  },
+  {
+   "date": "2026-12-27",
+   "views": 2035,
+   "watchMinutes": 1602,
+   "subscribersGained": 3,
+   "subscribersLost": 7
   }
  ],
  "countries": [
   {
    "country": "IN",
-   "views": 18693003
+   "views": 18693795
   },
   {
    "country": "US",
@@ -198,7 +198,7 @@
   },
   {
    "country": "KE",
-   "views": 558
+   "views": 525
   },
   {
    "country": "BD",
