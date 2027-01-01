@@ -1,10 +1,10 @@
 {
- "generatedAt": "2027-01-01T10:34:13.448Z",
+ "generatedAt": "2027-01-01T18:29:56.003Z",
  "sample": false,
  "startDate": "2026-12-05",
  "endDate": "2027-01-01",
  "totals": {
-  "views": 18681402,
+  "views": 18681393,
   "watchMinutes": 23172268,
   "avgViewDurationSec": 193,
   "subscribersGained": 20636,
@@ -174,7 +174,7 @@
   },
   {
    "date": "2026-12-28",
-   "views": 1689,
+   "views": 1680,
    "watchMinutes": 1359,
    "subscribersGained": 4,
    "subscribersLost": 7
